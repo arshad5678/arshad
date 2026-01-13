@@ -169,7 +169,7 @@ const Index = () => {
                 transition={{ delay: 0.7 }}
                 classNpame="text-2xl md:text-3xl mb-6 font-medium text-secondary"
               >
-                Frontend Developer
+                Full Stack Developer
               </motion.p>
               <div className="h-16 mb-12">
                 <TypeAnimation
